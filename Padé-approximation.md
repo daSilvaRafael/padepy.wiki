@@ -19,17 +19,19 @@ For a more detailed history see [3].
 
 Definition
 ==========
+Let f(x) be a formal power series
 
 ![image](https://user-images.githubusercontent.com/54399699/176915109-6c7f50a9-6998-4e86-a2a0-fdbba3f680e5.png)
 
+If there are polynomios N(x) and D(x), of degree less or equal to p and q, respectively, such that, D(0) != 0 and
 
-Direct algorithm, in Frobeniuos sense
-=====================================
+![image](https://user-images.githubusercontent.com/54399699/176916711-a4839642-f05e-4866-a17f-536d0165f581.png)
+
+then the rational function N(x)/D(x) is called a Padé approximant of f(x), and can be denoted by 
+
+![image](https://user-images.githubusercontent.com/54399699/176917202-9927c6e8-aebe-4382-8105-21e47e3dfbc4.png)
 
 
-
-Baker's recursive algorithm
-===========================
 
 
 
