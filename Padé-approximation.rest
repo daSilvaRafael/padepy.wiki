@@ -14,3 +14,20 @@ For a more detailed history see [3].
 .. [1] Padé, H. (1892). Sur la représentation approchée d’une fonction par des fractions rationnelles. Annales scientifiques de l’École normale supérieure, 9(9):3–93.
 .. [2] Baker, G. A. J. (1975). Essentials of Padé Approximants. Academic Press.
 .. [3] Brezinski, C. (1991). History of Continued Fractions and Padé Approximants. Springer Series in Computational Mathematics, Verlag Berlin Heidelberg.
+
+Definition
+==========
+
+
+
+Direct algorithm, in Frobeniuos sense
+=====================================
+
+
+
+Baker's recursive algorithm
+===========================
+
+
+
+
