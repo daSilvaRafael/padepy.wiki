@@ -24,9 +24,7 @@ The official documentation is hosted by Read the Docs: https://padepy.readthedoc
 
 
 
-"(...) such an outstandingly good approximation (...) is perhaps yet another instance of a phenomenon already 
-
-noted in the Padé approximant literature that is not yet well understood." - Gatheral, J. and Radoicic, R. (2019)
+"(...) such an outstandingly good approximation (...) is perhaps yet another instance of a phenomenon already noted in the Padé approximant literature that is not yet well understood." - Gatheral, J. and Radoicic, R. (2019)
 
 
 
