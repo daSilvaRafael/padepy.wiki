@@ -7,25 +7,3 @@ Documentation
 -------------
 
 The official documentation is hosted by Read the Docs: https://padepy.readthedocs.io/en/latest/
-
-"Abel wrote [1826]: "On the whole, divergent series are a deviltry, and it is a shame to base any demonstration upon them. By using them one can produce any result he wishes, and they are the cause of many calamities and paradoxes." - Baker, G. and Gammel, J. (1970)
-
-
-
-"Padé suggested in 1894 that the foundation of a theory of divergent series be based upon the continued factions of his tables."  - Brezinski, C. (1991)
-
-
-
-"The usefulness of Padé approximants was rediscovered (...) when physicists realized that they were very attractive in the solution of a problem involving convergent and divergent power (...)." - Brezinski, C. (1994)
-
-
-
-"Since the beginning of the age of computers, which made the quick and easy computation of Padé approximants (...) possible, people have noticed that while they generally converge in an excellent manner, these approximants are bedeviled by "defects"."  - Baker, G. (1999)
-
-
-
-"(...) such an outstandingly good approximation (...) is perhaps yet another instance of a phenomenon already noted in the Padé approximant literature that is not yet well understood." - Gatheral, J. and Radoicic, R. (2019)
-
-
-
-https://lnkd.in/ef8qGpeq
